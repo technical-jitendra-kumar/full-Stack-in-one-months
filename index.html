@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day4</title>
+    <linkv rel="stylesheet" href="style.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+
+        #title {
+            text-align: center;
+            color: #f5efef;
+            background-color: green;
+            margin: 0;
+            padding: 0;
+        }
+
+        #table-title {
+            text-align: center;
+        }
+
+        #video-title {
+            text-align: center;
+        }
+
+        nav {
+            background-color: #333;
+            color: #fff;
+            padding: 10px 0;
+        }
+
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: left;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+        }
+
+        form {
+            border: 1px solid #ccc;
+            padding: 20px;
+            width: 300px;
+            margin: 20px auto;
+            background-color: #fff;
+        }
+
+        table {
+            width: 80%;
+            margin: 20px auto;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid #ccc;
+        }
+
+        th, td {
+            padding: 10px;
+            text-align: left;
+        }
+        iframe {
+            display: block;
+            margin: 20px auto;
+            text-align: center;
+        }
+        footer {
+            text-align: center;
+            padding: 10px 0;
+            background-color: #333;
+            color: #fff;
+        }
+        #submit-button {
+            background-color: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+
+</head>
+<body>
+    
+    <h1 id="title">Student Registration Page</h1>
+
+    <nav>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <form action="submit_registration.php" method="POST">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required><br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+
+        <label for="course">Course:</label>
+        <input type="text" id="course" name="course" required><br><br>
+
+        <input type="submit" value="Register" id="submit-button">
+
+    </form>
+    <h1 id="table-title">Student Table</h1>
+    <table border="1" collspacing="0" cellpadding="5" >
+
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Course</th>
+                <th>City</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Sample data -->
+            <tr>
+                <td>John Doe</td>
+                <td>Computer Science</td>  
+                <td>New York</td>
+            </tr>
+            <tr>
+                <td>Jane Smith</td>
+                <td>Mathematics</td>
+                <td>Los Angeles</td>
+            </tr>
+            <tr>
+                <td>Michael Johnson</td>
+                <td>Physics</td>
+                <td>Chicago</td>
+            </tr>
+        </tbody>
+        </tbody>
+        </tbody>
+    </table>
+
+    <h1 id="video-title">Course Video</h1>
+    <iframe width="560" height="315" src="https://www.youtube.com/embed/nx-mGN2Fz5M" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    <footer>
+        <p>&copy; 2024 Student Registration Page. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
